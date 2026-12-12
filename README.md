@@ -11,7 +11,7 @@ https://cdn.jsdelivr.net/gh/satgasim/ikon-aplikasi@v1/png/192/NN-nama.png
 ```
 Contoh: `https://cdn.jsdelivr.net/gh/satgasim/ikon-aplikasi@v1/png/192/01-contact-center.png`
 
-`@v1` = versi tetap (tag). Ikon baru → buat tag baru (mis. `v2`) agar jsDelivr memuat versi terbaru.
+`@v1` = branch versi tetap (jangan diubah). Ikon baru → buat branch baru (mis. `v2`) agar jsDelivr memuat versi terbaru tanpa menunggu cache.
 
 ## Pasang di Apps Script
 ```javascript
